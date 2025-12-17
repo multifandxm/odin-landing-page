@@ -1,0 +1,49 @@
+body {
+    font-family: Roboto, sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+.hero {
+    background-color: #1F2937;
+}
+
+.logo, .title {
+    color: #f9faf8;
+}
+
+.logo {
+    font-size: 24px;
+}
+
+.title {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.secondaryText, a {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.signUp {
+    background-color: #3882f6;
+    font-size: 18px;
+    color: #f9faf8;
+    font-weight: bold;
+    padding: 8px 28px;
+    border-radius: 5px;
+}
+
+.img {
+    background-color: rgb(229, 231, 235, 0.5);
+    text-align: center;
+    color: #f9faf8;
+    padding: 20px 50px;
+}
