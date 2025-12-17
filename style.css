@@ -38,10 +38,11 @@ li {
 
 .logo {
     font-size: 24px;
+    font-weight: bold;
 }
 
-.belowHeader, .infoSec, .quoteSec, .signUpSec {
-    padding: 100px 100px;
+.belowHeader, .infoSec, .quoteSec {
+    padding: 100px 150px;
 }
 
 .belowHeader{
@@ -127,6 +128,7 @@ gap: 16px;
 .saidBy {
     font-weight: 900;
     font-size: 18px;
+    text-align: end;
 }
 
 /*SECTION 3*/
@@ -138,14 +140,19 @@ gap: 16px;
 
 .signUpBox {
     background-color: #3882f6;
-    padding: 20px 40px;
+    padding: 60px 170px;
     border-radius: 10px;
     margin: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .border {
     border: solid 3px #f9faf8;
     border-radius: 10px;
+    width: 160px;
+    height: fit-content;
 }
 
 /*FOOTER*/
