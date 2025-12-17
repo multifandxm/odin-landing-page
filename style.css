@@ -1,15 +1,31 @@
 body {
     font-family: Roboto, sans-serif;
+    display: flex;
+    flex-direction: column;
 }
 
 /*HERO*/
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 100px;
+    align-items: center;
+}
 
 a {
     text-decoration: none;
 }
 
 li {
-    list-style: none;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.links {
+    display: flex;
+    gap: 16px;
 }
 
 .hero, footer {
@@ -22,6 +38,15 @@ li {
 
 .logo {
     font-size: 24px;
+}
+
+.belowHeader, .infoSec, .quoteSec, .signUpSec {
+    padding: 100px 100px;
+}
+
+.belowHeader{
+display: flex;
+gap: 16px;
 }
 
 .title {
@@ -49,6 +74,8 @@ li {
     text-align: center;
     color: #f9faf8;
     padding: 20px 50px;
+    display: flex;
+    align-items: center;
 }
 
 /*SECTION 1*/
@@ -56,24 +83,32 @@ li {
 .infoSec {
     background-color: white;
     color: #1f2937;
+    text-align: center;
+}
 
+.infoTitle {
+    font-size: 36px;
+    font-weight: 900;
+    margin-bottom: 64px;
 }
 
 .info {
-    font-size: 36px;
-    font-weight: 900;
+    display: flex;
+    justify-content: center;
+    gap: 32px;
 }
 
 .boxText {
-    text-align: center;
     font-size: 18px;
+    max-width: 160px;
 }
 
 .box {
-    border: solid 4px #3882f6;
-    width: 100px;
-    height: 100px;
+    border: solid 3px #3882f6;
+    width: 160px;
+    height: 165px;
     border-radius: 10px;
+    margin-bottom: 12px;
 }
 
 /*SECTION 2*/
@@ -118,4 +153,6 @@ li {
 footer {
     color: #f9faf8;
     padding: 20px;
+    display: flex;
+    justify-content: center;
 }
